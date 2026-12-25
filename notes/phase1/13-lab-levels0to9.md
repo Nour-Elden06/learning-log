@@ -14,3 +14,7 @@ Date: 19/20-12-2026 Time: ~2h
 1. grep again is still a little complicated but I improved at using it.
 2. Forgot to save some passwords and had to retry their respective levels in order to find them and access the following levels, but this time I saved them in a local file.
 3. Took me some time to understand how to access the files in level 6 because they were not hidden like normal hidden files. 
+
+
+## Next: 
+Session 14: Groups, Permissions, Sudo.

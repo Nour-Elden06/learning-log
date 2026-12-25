@@ -13,3 +13,6 @@ Date 18-12-2026  Time: ~6h
 ## Confused by:
 1. How 'grep' works, got that after trying a few simple examples.
 2. Setting up a remote machine wasn't easy, but I found out I can just set one up locally on my virtual machine.
+
+## Next:
+ Session 13: LAB: Bandit levels 0-9.
